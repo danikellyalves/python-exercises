@@ -1,0 +1,1 @@
+print ("Olá, Docker rodando Python")
